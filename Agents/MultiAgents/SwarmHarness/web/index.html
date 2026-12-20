@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>neural-swarms</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><span class="mark"></span><span>neural-<b>swarms</b></span></a>
+  <nav class="crumbs" id="crumbs"></nav>
+  <div class="vitals" id="vitals"></div>
+</header>
+
+<main id="home" class="home" hidden>
+  <h1>Runs</h1>
+  <p class="sub">Every swarm you've launched. Click one to follow it.</p>
+  <div class="run-list" id="run-list"></div>
+</main>
+
+<main id="run" class="run" hidden>
+  <aside class="rail">
+    <a class="rail-item overview-link" id="overview-link">Overview <span class="key">esc</span></a>
+    <section>
+      <h2>Agents <span class="key">1–9</span></h2>
+      <div id="rail-agents"></div>
+    </section>
+    <section>
+      <h2>Files</h2>
+      <div id="rail-files"></div>
+    </section>
+  </aside>
+  <div class="stage" id="stage"></div>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>

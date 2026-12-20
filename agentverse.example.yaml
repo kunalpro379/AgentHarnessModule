@@ -1,0 +1,162 @@
+# =====================================================================
+# AgentVerse — ONE yaml for EVERYTHING
+# =====================================================================
+# Agent + tools + memory + workers + subagents + swarm + patterns +
+# HITL + workflows + observability — sab yahin configure hota hai.
+#
+# Build it:
+#   python -m Agents.Builder agentverse.example.yaml --dry-run   # resolve only
+#   python -m Agents.Builder agentverse.example.yaml             # build + run harness
+# Or from Python:
+#   from Agents.Builder import AgentVerseBuilder
+#   agent = AgentVerseBuilder("agentverse.example.yaml").build()
+# =====================================================================
+
+# ---- identity -------------------------------------------------------------
+name: support-copilot
+goal: "Answer customer questions, handle orders, escalate refunds"
+system_prompt: ""
+workspace: "."
+
+# ---- model ----------------------------------------------------------------
+llm:
+  provider: nemotron           # auto | openai | anthropic | openrouter | local | acp | nemotron
+  model: nvidia/nemotron-3.5-lightning-30b-a3b
+  base_url: null
+  api_key_env: NVIDIA_API_KEY  # env var name holding the key
+  temperature: 0.2
+  max_tokens: null
+  fallback_model: null
+  reasoning_effort: null       # low | medium | high
+
+# ---- tools ----------------------------------------------------------------
+tools:
+  preset: full                 # full | minimal | coding | partner_safe | default
+  include: []                  # tool names to force-include
+  exclude: []                  # tool names to force-exclude
+  policy: default              # default | partner_safe | custom
+  mcp_servers:                 # attach MCP servers to the agent
+    - name: agent-browser
+      command: ["npx", "-y", "agent-browser", "mcp"]
+      args: []
+      env: {}
+      url: null
+    - name: docs
+      command: ["npx", "-y", "docs-mcp-server"]
+      args: []
+      env: {}
+      url: null
+
+# ---- memory ---------------------------------------------------------------
+memory:
+  enabled: true
+  backend: engine              # engine | agent_memory | cognee | none
+  path: ""
+  session_id: ""
+
+# ---- context --------------------------------------------------------------
+context:
+  budget: 64000
+  manager: agentic             # agentic | default | off
+  compact_to: 0.8
+  keep_recent_turns: 6
+  max_steps: null
+
+# ---- background workers ---------------------------------------------------
+workers:
+  enabled: true
+  max_concurrency: 4
+  timeout: null                # seconds (null = inf)
+  max_depth: 3
+  agent_max_steps: 40
+  wait_for_completion: true
+  wait_timeout: 180.0
+
+# ---- subagents (delegable roster) -----------------------------------------
+# Each becomes an entry the harness can delegate to (Delegate/Swarm/AgentBuilder).
+subagents:
+  - id: researcher
+    role: research
+    prompt: "Find and summarise sources relevant to the question."
+    model: null
+    tools: []
+    max_steps: null
+    memory: false
+    preset: minimal
+  - id: writer
+    role: write
+    prompt: "Turn findings into a clear final answer."
+    model: null
+    tools: []
+    max_steps: null
+    memory: false
+    preset: minimal
+  # - id: reviewer
+  #   role: review
+  #   prompt: "Check the draft for correctness and tone."
+
+# ---- swarm (neural-swarms harness) ----------------------------------------
+# enabled: true  ->  validates + launches a swarm team alongside the agent.
+#   * give yaml_path / yaml_text for a hand-written swarm file, OR
+#   * set agents: N to auto-generate one agent per subagent.
+# Requires agent CLIs (claude/codex/*-acp) configured: `python -m Agents.MultiAgents.SwarmHarness providers`
+swarm:
+  enabled: false               # flip to true on a machine with agent CLIs set up
+  name: support-swarm
+  yaml_path: null              # e.g. swarm.yaml
+  yaml_text: null              # or inline yaml
+  project: "."                 # folder agents with write:[project] may edit
+  agents: 2                    # auto-generate N swarm agents (uses subagents if present)
+  budget_tokens: 400000
+  shared: []                   # shared folders e.g. [notes, drafts]
+  private: false               # true = agents can't read each other's folders
+  model: null                  # swarm agent model override
+  effort: null                 # low | medium | high
+  max_agents: 8
+  max_total_tokens: 2000000
+
+# ---- design patterns --------------------------------------------------------
+# mode: all | none | selected
+patterns:
+  mode: selected
+  names:
+    - react
+    - orchestrator_workers
+    # - reflection
+    # - tiered_memory
+    # - verification_loop
+  options: {}
+
+# ---- human-in-the-loop ------------------------------------------------------
+hitl:
+  enabled: false
+  auto_approve: workspace_write   # read | workspace_write | external | dangerous
+  deny_above: dangerous
+  # approver is a callable — set from Python, not yaml:
+  #   AgentVerseBuilder(cfg).with_hitl(approver=my_fn)
+
+# ---- orchestration ----------------------------------------------------------
+orchestration:
+  preset: full                 # full | minimal | small-model
+  multi_agent: true
+  allow_delegate: true
+  profile: default             # default | finance | voice | ...
+  sandbox: local               # local | docker | microsandbox
+  sandbox_image: "python:3.12-slim"
+  a2a_endpoints: []            # agent-to-agent protocol endpoints
+  checkpoint_on_start: true
+
+# ---- workflows ---------------------------------------------------------------
+# Bind flows from Workflows/Flows/* (registry-discovered).
+workflows:
+  ids: []                      # e.g. [order-support, content-generation]
+  auto_match: true             # let the workflow context builder pick by intent
+
+# ---- observability ------------------------------------------------------------
+observability:
+  tracing: false
+  log_path: null
+  event_stream: false
+
+# ---- escape hatch --------------------------------------------------------------
+extra: {}

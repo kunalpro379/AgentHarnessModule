@@ -1,0 +1,169 @@
+{
+  "name": "support-copilot",
+  "goal": "Answer customer questions, handle orders, escalate refunds",
+  "system_prompt": "",
+  "workspace": ".",
+  "llm": {
+    "provider": "nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "base_url": null,
+    "api_key_env": "NVIDIA_API_KEY",
+    "temperature": 0.2,
+    "max_tokens": null,
+    "fallback_model": null,
+    "reasoning_effort": null
+  },
+  "tools": {
+    "preset": "full",
+    "include": [],
+    "exclude": [],
+    "mcp_servers": [
+      {
+        "name": "agent-browser",
+        "command": [
+          "npx",
+          "-y",
+          "agent-browser",
+          "mcp"
+        ],
+        "args": [],
+        "env": {},
+        "url": null
+      },
+      {
+        "name": "docs",
+        "command": [
+          "npx",
+          "-y",
+          "docs-mcp-server"
+        ],
+        "args": [],
+        "env": {},
+        "url": null
+      }
+    ],
+    "policy": "default"
+  },
+  "memory": {
+    "enabled": true,
+    "backend": "engine",
+    "path": "",
+    "session_id": ""
+  },
+  "context": {
+    "budget": 64000,
+    "manager": "agentic",
+    "compact_to": 0.8,
+    "keep_recent_turns": 6,
+    "max_steps": null
+  },
+  "workers": {
+    "enabled": true,
+    "max_concurrency": 4,
+    "timeout": null,
+    "max_depth": 3,
+    "agent_max_steps": 40,
+    "wait_for_completion": true,
+    "wait_timeout": 180.0
+  },
+  "subagents": [
+    {
+      "id": "researcher",
+      "role": "research",
+      "prompt": "Find and summarise sources relevant to the question.",
+      "model": null,
+      "tools": [],
+      "max_steps": null,
+      "memory": false,
+      "preset": "minimal"
+    },
+    {
+      "id": "writer",
+      "role": "write",
+      "prompt": "Turn findings into a clear final answer.",
+      "model": null,
+      "tools": [],
+      "max_steps": null,
+      "memory": false,
+      "preset": "minimal"
+    }
+  ],
+  "swarm": {
+    "enabled": true,
+    "name": "support-swarm",
+    "yaml_path": null,
+    "yaml_text": null,
+    "project": ".",
+    "agents": 4,
+    "budget_tokens": 400000,
+    "shared": [],
+    "private": false,
+    "model": null,
+    "effort": null,
+    "max_agents": 8,
+    "max_total_tokens": 2000000
+  },
+  "patterns": {
+    "mode": "all",
+    "names": [
+      "react",
+      "query_decomposition",
+      "planner_executor",
+      "reflection",
+      "reflex",
+      "improvement_loop",
+      "extended_context",
+      "tool_selection",
+      "human_checkpoint",
+      "guardrails",
+      "event_triggers",
+      "tree_search",
+      "chaining",
+      "debate",
+      "model_routing",
+      "verification_loop",
+      "parallelization",
+      "routing",
+      "durable_execution",
+      "tiered_memory",
+      "orchestrator_workers",
+      "augmented_llm",
+      "code_action",
+      "extended_modes",
+      "context_engineering",
+      "extended_memory"
+    ],
+    "options": {}
+  },
+  "hitl": {
+    "enabled": true,
+    "auto_approve": "workspace_write",
+    "deny_above": "dangerous"
+  },
+  "orchestration": {
+    "preset": "full",
+    "multi_agent": true,
+    "allow_delegate": true,
+    "profile": "default",
+    "sandbox": "local",
+    "sandbox_image": "python:3.12-slim",
+    "a2a_endpoints": [],
+    "checkpoint_on_start": true
+  },
+  "workflows": {
+    "ids": [
+      "web-browsing",
+      "coding-agent",
+      "order-support",
+      "research",
+      "content-generation"
+    ],
+    "auto_match": true
+  },
+  "observability": {
+    "tracing": false,
+    "log_path": null,
+    "event_stream": false
+  },
+  "extra": {}
+}

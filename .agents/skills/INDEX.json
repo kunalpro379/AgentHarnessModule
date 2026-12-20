@@ -1,0 +1,201 @@
+[
+  {
+    "id": "coding/cli-engineering",
+    "name": "cli-engineering",
+    "category": "coding",
+    "description": "Autonomous terminal software engineering: inspect, edit, test, and verify code with minimal safe changes.",
+    "tags": [
+      "coding",
+      "cli",
+      "terminal",
+      "testing"
+    ],
+    "path": ".agents/skills/coding/cli-engineering/SKILL.md"
+  },
+  {
+    "id": "coding/ide-refactoring",
+    "name": "ide-refactoring",
+    "category": "coding",
+    "description": "Safe multi-file refactoring, semantic search, diff discipline, and architectural cleanup.",
+    "tags": [
+      "coding",
+      "refactor",
+      "architecture",
+      "diff"
+    ],
+    "path": ".agents/skills/coding/ide-refactoring/SKILL.md"
+  },
+  {
+    "id": "coding/autonomous-swe",
+    "name": "autonomous-swe",
+    "category": "coding",
+    "description": "End-to-end software delivery: design, scaffold, implement, run, verify, and document full projects.",
+    "tags": [
+      "swe",
+      "autonomous",
+      "fullstack",
+      "delivery"
+    ],
+    "path": ".agents/skills/coding/autonomous-swe/SKILL.md"
+  },
+  {
+    "id": "coding/git-and-commits",
+    "name": "git-and-commits",
+    "category": "coding",
+    "description": "Conventional commit titles, clean diffs, branch hygiene, and PR summaries.",
+    "tags": [
+      "git",
+      "commit",
+      "pr",
+      "diff"
+    ],
+    "path": ".agents/skills/coding/git-and-commits/SKILL.md"
+  },
+  {
+    "id": "ui-and-apps/fullstack-web-builder",
+    "name": "fullstack-web-builder",
+    "category": "ui-and-apps",
+    "description": "Build complete, responsive web applications with clean routing, typed APIs, and modern UI components.",
+    "tags": [
+      "web",
+      "fullstack",
+      "react",
+      "vite",
+      "builder"
+    ],
+    "path": ".agents/skills/ui-and-apps/fullstack-web-builder/SKILL.md"
+  },
+  {
+    "id": "ui-and-apps/ui-design-systems",
+    "name": "ui-design-systems",
+    "category": "ui-and-apps",
+    "description": "Visual hierarchy, typography, spacing rhythm, dark/light themes, and accessible component design.",
+    "tags": [
+      "design",
+      "ui",
+      "ux",
+      "accessibility",
+      "tailwind"
+    ],
+    "path": ".agents/skills/ui-and-apps/ui-design-systems/SKILL.md"
+  },
+  {
+    "id": "research-and-web/deep-research",
+    "name": "deep-research",
+    "category": "research-and-web",
+    "description": "Multi-step evidence-backed research synthesis with source verification and structured reports.",
+    "tags": [
+      "research",
+      "synthesis",
+      "citations",
+      "report"
+    ],
+    "path": ".agents/skills/research-and-web/deep-research/SKILL.md"
+  },
+  {
+    "id": "research-and-web/web-search-qa",
+    "name": "web-search-qa",
+    "category": "research-and-web",
+    "description": "Direct, concise real-time web lookup with grounded answers and zero fluff.",
+    "tags": [
+      "search",
+      "web",
+      "qa",
+      "citations"
+    ],
+    "path": ".agents/skills/research-and-web/web-search-qa/SKILL.md"
+  },
+  {
+    "id": "general-assistant/reasoning-and-planning",
+    "name": "reasoning-and-planning",
+    "category": "general-assistant",
+    "description": "Structured multi-step reasoning, decomposition, trade-off analysis, and verification before answering.",
+    "tags": [
+      "reasoning",
+      "planning",
+      "verification",
+      "logic"
+    ],
+    "path": ".agents/skills/general-assistant/reasoning-and-planning/SKILL.md"
+  },
+  {
+    "id": "general-assistant/output-styles",
+    "name": "output-styles",
+    "category": "general-assistant",
+    "description": "Adapt communication tone across concise, explanatory, learning, formal, and executive styles.",
+    "tags": [
+      "style",
+      "tone",
+      "communication",
+      "markdown"
+    ],
+    "path": ".agents/skills/general-assistant/output-styles/SKILL.md"
+  },
+  {
+    "id": "general-assistant/voice-and-multimodal",
+    "name": "voice-and-multimodal",
+    "category": "general-assistant",
+    "description": "Spoken-first conversational rules and vivid image/media prompt crafting.",
+    "tags": [
+      "voice",
+      "audio",
+      "image",
+      "multimodal"
+    ],
+    "path": ".agents/skills/general-assistant/voice-and-multimodal/SKILL.md"
+  },
+  {
+    "id": "security-and-ops/security-and-scam-audit",
+    "name": "security-and-scam-audit",
+    "category": "security-and-ops",
+    "description": "Defensive security auditing, phishing/scam triage, and prompt-injection hardening.",
+    "tags": [
+      "security",
+      "audit",
+      "phishing",
+      "guardrails"
+    ],
+    "path": ".agents/skills/security-and-ops/security-and-scam-audit/SKILL.md"
+  },
+  {
+    "id": "security-and-ops/tool-and-api-orchestration",
+    "name": "tool-and-api-orchestration",
+    "category": "security-and-ops",
+    "description": "Reliable tool selection, MCP server integration, external REST API connectors, and error recovery.",
+    "tags": [
+      "tools",
+      "mcp",
+      "api",
+      "connectors",
+      "orchestration"
+    ],
+    "path": ".agents/skills/security-and-ops/tool-and-api-orchestration/SKILL.md"
+  },
+  {
+    "id": "productivity-and-data/docs-and-productivity",
+    "name": "docs-and-productivity",
+    "category": "productivity-and-data",
+    "description": "Drafting specs, ADRs, READMEs, structured wikis, email replies, and project plans.",
+    "tags": [
+      "docs",
+      "writing",
+      "email",
+      "specs",
+      "productivity"
+    ],
+    "path": ".agents/skills/productivity-and-data/docs-and-productivity/SKILL.md"
+  },
+  {
+    "id": "productivity-and-data/notebook-and-data",
+    "name": "notebook-and-data",
+    "category": "productivity-and-data",
+    "description": "Interactive Python notebook exploration, data cleaning, visualization, and reproducible checks.",
+    "tags": [
+      "notebook",
+      "python",
+      "data",
+      "charts"
+    ],
+    "path": ".agents/skills/productivity-and-data/notebook-and-data/SKILL.md"
+  }
+]

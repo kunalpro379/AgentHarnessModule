@@ -1,0 +1,25 @@
+[project]
+name = "agentverse"
+version = "0.1.0"
+description = "Configurable agentic framework: library-owned memory/RAG/context, user-owned workflows/prompts/tools"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.6",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.29", "sse-starlette>=2.0"]
+platform = ["pyodbc>=5.0", "PyJWT>=2.8", "bcrypt>=4.1"]
+openai = ["openai>=1.30"]
+anthropic = ["anthropic>=0.34"]
+vector = ["qdrant-client>=1.9", "chromadb>=0.5"]
+mcp = ["mcp>=1.0"]
+tracing = ["opentelemetry-sdk>=1.25"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["Agents", "API", "Databases", "Services", "Webserver", "Workflows"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

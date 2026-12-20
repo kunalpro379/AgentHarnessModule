@@ -1,0 +1,31 @@
+# Reference / scratch folder
+DONTREADME/
+.agent_tmp/
+
+# Env files — never commit secrets
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

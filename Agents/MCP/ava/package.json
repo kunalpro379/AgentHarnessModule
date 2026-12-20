@@ -1,0 +1,9 @@
+{
+  "name": "finkosh-ava-mcp",
+  "private": true,
+  "description": "Pinned AVA (AntV) MCP server used by the agent for chart recommendation (GPT-Vis configs).",
+  "dependencies": {
+    "@antv/ava": "4.0.6",
+    "mcp-server-ava": "0.1.3"
+  }
+}

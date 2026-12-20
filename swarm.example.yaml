@@ -1,0 +1,37 @@
+# =====================================================================
+# SwarmHarness swarm file — a team of coding agents in ONE yaml.
+# Launch:  python -m Agents.MultiAgents.SwarmHarness launch swarm.yaml --project .
+# Needs agent CLIs configured first:
+#   python -m Agents.MultiAgents.SwarmHarness providers
+# =====================================================================
+name: sentence-count
+goal: "Add sentence counting to this project, with tests"
+
+policies:
+  builder:  {send: [reviewer], write: [project]}
+  reviewer: {send: [builder]}
+
+swarm:
+  start: [builder]
+  budget_tokens: 400000
+
+agents:
+  - id: builder
+    command: [claude]
+    model: sonnet
+    effort: low
+    budget_tokens: 300000
+    policies: [builder]
+    prompt: |
+      You add sentence counting to this project, with tests. Run the tests.
+      When they pass, ask `reviewer` to review your change, and fix what it finds.
+
+  - id: reviewer
+    command: [claude]
+    model: sonnet
+    effort: low
+    budget_tokens: 200000
+    policies: [reviewer]
+    prompt: |
+      You review the change `builder` makes to this project. Read the code, look for bugs
+      and missing tests, and reply with what to fix, or that it looks good. You don't edit files.

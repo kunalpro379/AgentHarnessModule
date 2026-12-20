@@ -1,0 +1,92 @@
+[
+  {
+    "id": "run-9cc81f7e46",
+    "name": "swarm-adaptive",
+    "architecture": "swarm",
+    "task": "Browser on internet",
+    "user_id": "101A7929-981F-445D-BDB9-60ED8D2F526D",
+    "agents": [
+      "researcher",
+      "writer"
+    ],
+    "agent_specs": [
+      {
+        "name": "researcher",
+        "role": "research",
+        "max_steps": 12,
+        "preset": "minimal"
+      },
+      {
+        "name": "writer",
+        "role": "write",
+        "max_steps": 12,
+        "preset": "minimal"
+      }
+    ],
+    "state": "completed",
+    "started_at": 1797789303.4699805,
+    "finished_at": 1797789327.887965,
+    "events": [
+      {
+        "from": "coordinator",
+        "to": "researcher",
+        "text": "Spawning swarm 'swarm-adaptive' with 2 agents",
+        "at": 1797789303.4752514
+      }
+    ],
+    "outputs": [
+      {
+        "agent": "researcher",
+        "status": "completed",
+        "output": ""
+      }
+    ],
+    "final_output": "[swarm completed \u2014 1 completed, 0 failed, 24.3s]\nresearcher: I'm ready to help with internet research, but I need a bit more direction. Your task says \"Browser on internet\" but doesn't specify what topic to look up.\n\nCould you tell me:\n\n1. **What topic or subject** should I research?\n2. **Any specific questions** you want answered?\n3. **Preferred sources** (e.g., official documentation, news sites, academic papers, etc.)?\n\nOnce you provide a topic, I can use the browser automation tools to search the web, gather information, and report back my findings.",
+    "error": null
+  },
+  {
+    "id": "run-a210e9288b",
+    "name": "swarm-adaptive",
+    "architecture": "swarm",
+    "task": "buy me an earphone on amazon",
+    "user_id": "101A7929-981F-445D-BDB9-60ED8D2F526D",
+    "agents": [
+      "researcher",
+      "writer"
+    ],
+    "agent_specs": [
+      {
+        "name": "researcher",
+        "role": "research",
+        "max_steps": 12,
+        "preset": "minimal"
+      },
+      {
+        "name": "writer",
+        "role": "write",
+        "max_steps": 12,
+        "preset": "minimal"
+      }
+    ],
+    "state": "completed",
+    "started_at": 1797789347.5870829,
+    "finished_at": 1797789377.1026473,
+    "events": [
+      {
+        "from": "coordinator",
+        "to": "researcher",
+        "text": "Spawning swarm 'swarm-adaptive' with 2 agents",
+        "at": 1797789347.5923617
+      }
+    ],
+    "outputs": [
+      {
+        "agent": "researcher",
+        "status": "completed",
+        "output": ""
+      }
+    ],
+    "final_output": "[swarm failed \u2014 0 completed, 1 failed, 29.4s]\nresearcher: Error: 'update_plan'",
+    "error": null
+  }
+]

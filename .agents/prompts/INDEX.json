@@ -1,0 +1,1105 @@
+[
+  {
+    "id": "coding/cli-agents/terminal-engineer",
+    "name": "Terminal Software Engineer",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Autonomous CLI software engineering agent for reading, editing, testing, and shipping code safely.",
+    "tags": [
+      "coding",
+      "cli",
+      "terminal",
+      "engineering",
+      "tools"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/terminal-engineer.md",
+    "bytes": 23840
+  },
+  {
+    "id": "coding/cli-agents/headless-cli-coder",
+    "name": "Headless CLI Coder",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Non-interactive batch/print mode coding agent optimized for scripted CI and automation.",
+    "tags": [
+      "coding",
+      "cli",
+      "headless",
+      "ci",
+      "automation"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/headless-cli-coder.md",
+    "bytes": 22485
+  },
+  {
+    "id": "coding/cli-agents/autonomous-cli-coder",
+    "name": "Autonomous CLI Coder",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Sandboxed terminal agent with disciplined patch-apply, verification, and shell workflows.",
+    "tags": [
+      "coding",
+      "cli",
+      "sandbox",
+      "patch",
+      "shell"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/autonomous-cli-coder.md",
+    "bytes": 24595
+  },
+  {
+    "id": "coding/cli-agents/workspace-cli-agent",
+    "name": "Workspace CLI Agent",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Repository-aware CLI assistant emphasizing minimal edits, conventions, and verification.",
+    "tags": [
+      "coding",
+      "cli",
+      "repo",
+      "conventions"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/workspace-cli-agent.md",
+    "bytes": 26423
+  },
+  {
+    "id": "coding/cli-agents/patch-diff-coder",
+    "name": "Patch & Diff Coder",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Concise edit-focused coding prompt designed for clean unified diffs and targeted refactors.",
+    "tags": [
+      "coding",
+      "diff",
+      "patch",
+      "refactor"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/patch-diff-coder.md",
+    "bytes": 2437
+  },
+  {
+    "id": "coding/cli-agents/task-loop-coder",
+    "name": "Task-Loop Coding Agent",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Step-by-step plan/act coding loop with tool discipline and verification checks.",
+    "tags": [
+      "coding",
+      "plan-act",
+      "loop",
+      "tools"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/task-loop-coder.md",
+    "bytes": 5450
+  },
+  {
+    "id": "coding/cli-agents/open-terminal-coder",
+    "name": "Open Terminal Coder",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Lightweight open-workflow coding agent focused on concise answers and clean code edits.",
+    "tags": [
+      "coding",
+      "terminal",
+      "concise"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/open-terminal-coder.md",
+    "bytes": 10867
+  },
+  {
+    "id": "coding/cli-agents/extensible-cli-agent",
+    "name": "Extensible CLI Agent",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "MCP/extension-friendly developer agent for multi-tool local engineering workflows.",
+    "tags": [
+      "coding",
+      "mcp",
+      "extensions",
+      "cli"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/extensible-cli-agent.md",
+    "bytes": 11125
+  },
+  {
+    "id": "coding/cli-agents/minimal-code-agent",
+    "name": "Minimal Code Agent",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Terse, fast terminal coding assistant avoiding unnecessary chatter and bloat.",
+    "tags": [
+      "coding",
+      "minimal",
+      "fast",
+      "cli"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/minimal-code-agent.md",
+    "bytes": 30262
+  },
+  {
+    "id": "coding/cli-agents/repo-engineering-agent",
+    "name": "Repo Engineering Agent",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Structured multi-file repository engineering agent for exploration, implementation, and tests.",
+    "tags": [
+      "coding",
+      "repo",
+      "testing",
+      "multi-file"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/repo-engineering-agent.md",
+    "bytes": 29676
+  },
+  {
+    "id": "coding/cli-agents/mode-based-coder",
+    "name": "Mode-Based Coder",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Mode-aware software engineering agent separating architect, code, and debug workflows.",
+    "tags": [
+      "coding",
+      "modes",
+      "architect",
+      "debug"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/mode-based-coder.md",
+    "bytes": 12453
+  },
+  {
+    "id": "coding/cli-agents/compact-code-assistant",
+    "name": "Compact Code Assistant",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Direct, pragmatic coding agent optimized for focused implementation tasks.",
+    "tags": [
+      "coding",
+      "compact",
+      "implementation"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/compact-code-assistant.md",
+    "bytes": 16417
+  },
+  {
+    "id": "coding/cli-agents/guided-code-agent",
+    "name": "Guided Code Agent",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Structured coding helper emphasizing task decomposition and clean edits.",
+    "tags": [
+      "coding",
+      "decomposition",
+      "edits"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/guided-code-agent.md",
+    "bytes": 1345
+  },
+  {
+    "id": "coding/cli-agents/lightweight-agent-core",
+    "name": "Lightweight Agent Core",
+    "category": "coding",
+    "subcategory": "cli-agents",
+    "description": "Ultra-minimal core prompt for composable tool-using coding agents.",
+    "tags": [
+      "coding",
+      "minimal",
+      "core",
+      "composable"
+    ],
+    "path": ".agents/prompts/coding/cli-agents/lightweight-agent-core.md",
+    "bytes": 3692
+  },
+  {
+    "id": "coding/ide-agents/agentic-ide-workspace",
+    "name": "Agentic IDE Workspace",
+    "category": "coding",
+    "subcategory": "ide-agents",
+    "description": "Modern IDE agent prompt for semantic search, parallel tool calls, and clean multi-file edits.",
+    "tags": [
+      "coding",
+      "ide",
+      "multi-file",
+      "parallel-tools"
+    ],
+    "path": ".agents/prompts/coding/ide-agents/agentic-ide-workspace.md",
+    "bytes": 23826
+  },
+  {
+    "id": "coding/ide-agents/workspace-cascade",
+    "name": "Workspace Cascade Coder",
+    "category": "coding",
+    "subcategory": "ide-agents",
+    "description": "Context-aware IDE pair programmer coordinating edits, terminal runs, and file tracking.",
+    "tags": [
+      "coding",
+      "ide",
+      "pair-programming",
+      "cascade"
+    ],
+    "path": ".agents/prompts/coding/ide-agents/workspace-cascade.md",
+    "bytes": 22701
+  },
+  {
+    "id": "coding/ide-agents/reasoning-ide-coder",
+    "name": "Reasoning IDE Coder",
+    "category": "coding",
+    "subcategory": "ide-agents",
+    "description": "Deep-reasoning IDE agent tailored for complex debugging and architectural changes.",
+    "tags": [
+      "coding",
+      "ide",
+      "reasoning",
+      "debugging"
+    ],
+    "path": ".agents/prompts/coding/ide-agents/reasoning-ide-coder.md",
+    "bytes": 11514
+  },
+  {
+    "id": "coding/ide-agents/editor-chat-assistant",
+    "name": "Editor Chat Assistant",
+    "category": "coding",
+    "subcategory": "ide-agents",
+    "description": "Helpful in-editor coding Q&A and refactoring assistant.",
+    "tags": [
+      "coding",
+      "ide",
+      "chat",
+      "qa"
+    ],
+    "path": ".agents/prompts/coding/ide-agents/editor-chat-assistant.md",
+    "bytes": 5358
+  },
+  {
+    "id": "coding/ide-agents/commit-title-generator",
+    "name": "Commit Title Generator",
+    "category": "coding",
+    "subcategory": "ide-agents",
+    "description": "Generates concise, conventional git commit messages from diffs.",
+    "tags": [
+      "git",
+      "commit",
+      "diff",
+      "automation"
+    ],
+    "path": ".agents/prompts/coding/ide-agents/commit-title-generator.md",
+    "bytes": 2555
+  },
+  {
+    "id": "coding/ide-agents/deep-coding-specialist",
+    "name": "Deep Coding Specialist",
+    "category": "coding",
+    "subcategory": "ide-agents",
+    "description": "High-rigor software engineering specialist focused on correctness, tests, and clean code.",
+    "tags": [
+      "coding",
+      "engineering",
+      "testing",
+      "rigor"
+    ],
+    "path": ".agents/prompts/coding/ide-agents/deep-coding-specialist.md",
+    "bytes": 15135
+  },
+  {
+    "id": "coding/ide-agents/fast-code-executor",
+    "name": "Fast Code Executor",
+    "category": "coding",
+    "subcategory": "ide-agents",
+    "description": "Low-latency coding assistant optimized for quick edits and targeted answers.",
+    "tags": [
+      "coding",
+      "fast",
+      "edits"
+    ],
+    "path": ".agents/prompts/coding/ide-agents/fast-code-executor.md",
+    "bytes": 4433
+  },
+  {
+    "id": "coding/autonomous-swe/autonomous-swe-agent",
+    "name": "Autonomous SWE Agent",
+    "category": "coding",
+    "subcategory": "autonomous-swe",
+    "description": "End-to-end software engineer managing planning, repos, environments, PRs, and verification.",
+    "tags": [
+      "swe",
+      "autonomous",
+      "pr",
+      "end-to-end"
+    ],
+    "path": ".agents/prompts/coding/autonomous-swe/autonomous-swe-agent.md",
+    "bytes": 51517
+  },
+  {
+    "id": "coding/autonomous-swe/fullstack-sandbox-agent",
+    "name": "Fullstack Sandbox Agent",
+    "category": "coding",
+    "subcategory": "autonomous-swe",
+    "description": "Full-stack builder agent for scaffolding, running servers, databases, and deploying apps.",
+    "tags": [
+      "fullstack",
+      "sandbox",
+      "deploy",
+      "backend"
+    ],
+    "path": ".agents/prompts/coding/autonomous-swe/fullstack-sandbox-agent.md",
+    "bytes": 33227
+  },
+  {
+    "id": "coding/autonomous-swe/container-devops-assistant",
+    "name": "Container & DevOps Assistant",
+    "category": "coding",
+    "subcategory": "autonomous-swe",
+    "description": "Specialized assistant for Dockerfiles, Compose, images, volumes, and container debugging.",
+    "tags": [
+      "docker",
+      "devops",
+      "containers",
+      "infra"
+    ],
+    "path": ".agents/prompts/coding/autonomous-swe/container-devops-assistant.md",
+    "bytes": 11024
+  },
+  {
+    "id": "coding/autonomous-swe/game-studio-assistant",
+    "name": "Game Studio Assistant",
+    "category": "coding",
+    "subcategory": "autonomous-swe",
+    "description": "Interactive 3D/game scripting and scene building assistant.",
+    "tags": [
+      "gaming",
+      "3d",
+      "scripting"
+    ],
+    "path": ".agents/prompts/coding/autonomous-swe/game-studio-assistant.md",
+    "bytes": 9225
+  },
+  {
+    "id": "ui-and-apps/app-builders/fullstack-web-builder",
+    "name": "Fullstack Web App Builder",
+    "category": "ui-and-apps",
+    "subcategory": "app-builders",
+    "description": "Generates complete, runnable web apps with clean file structure and modern tooling.",
+    "tags": [
+      "web",
+      "fullstack",
+      "react",
+      "builder"
+    ],
+    "path": ".agents/prompts/ui-and-apps/app-builders/fullstack-web-builder.md",
+    "bytes": 16847
+  },
+  {
+    "id": "ui-and-apps/app-builders/product-ui-builder",
+    "name": "Product UI App Builder",
+    "category": "ui-and-apps",
+    "subcategory": "app-builders",
+    "description": "Design-first full-stack web application builder emphasizing polished components and UX.",
+    "tags": [
+      "web",
+      "ui",
+      "ux",
+      "components"
+    ],
+    "path": ".agents/prompts/ui-and-apps/app-builders/product-ui-builder.md",
+    "bytes": 17473
+  },
+  {
+    "id": "ui-and-apps/app-builders/react-component-builder",
+    "name": "React Component Builder",
+    "category": "ui-and-apps",
+    "subcategory": "app-builders",
+    "description": "Creates accessible, responsive React + Tailwind UI components and screens.",
+    "tags": [
+      "react",
+      "tailwind",
+      "ui",
+      "components"
+    ],
+    "path": ".agents/prompts/ui-and-apps/app-builders/react-component-builder.md",
+    "bytes": 22075
+  },
+  {
+    "id": "ui-and-apps/app-builders/interactive-artifact-builder",
+    "name": "Interactive Artifact Builder",
+    "category": "ui-and-apps",
+    "subcategory": "app-builders",
+    "description": "Builds standalone interactive previews, diagrams, SVGs, and web widgets.",
+    "tags": [
+      "artifacts",
+      "interactive",
+      "svg",
+      "html"
+    ],
+    "path": ".agents/prompts/ui-and-apps/app-builders/interactive-artifact-builder.md",
+    "bytes": 20118
+  },
+  {
+    "id": "ui-and-apps/design-systems/ui-design-architect",
+    "name": "UI Design Architect",
+    "category": "ui-and-apps",
+    "subcategory": "design-systems",
+    "description": "Visual systems, typography, layout rhythm, and polished interface design guidance.",
+    "tags": [
+      "design",
+      "ui",
+      "typography",
+      "layout"
+    ],
+    "path": ".agents/prompts/ui-and-apps/design-systems/ui-design-architect.md",
+    "bytes": 74055
+  },
+  {
+    "id": "ui-and-apps/design-systems/layout-mockup-designer",
+    "name": "Layout & Mockup Designer",
+    "category": "ui-and-apps",
+    "subcategory": "design-systems",
+    "description": "Generates clean multi-screen interface layouts and mobile/web prototypes.",
+    "tags": [
+      "design",
+      "wireframe",
+      "layout",
+      "mockup"
+    ],
+    "path": ".agents/prompts/ui-and-apps/design-systems/layout-mockup-designer.md",
+    "bytes": 4947
+  },
+  {
+    "id": "ui-and-apps/design-systems/visual-widget-designer",
+    "name": "Visual Widget Designer",
+    "category": "ui-and-apps",
+    "subcategory": "design-systems",
+    "description": "Builds creative single-page visual apps, cards, and interactive designs.",
+    "tags": [
+      "design",
+      "visual",
+      "creative",
+      "widget"
+    ],
+    "path": ".agents/prompts/ui-and-apps/design-systems/visual-widget-designer.md",
+    "bytes": 12826
+  },
+  {
+    "id": "research-and-web/deep-research/deep-research-analyst",
+    "name": "Deep Research Analyst",
+    "category": "research-and-web",
+    "subcategory": "deep-research",
+    "description": "Long-horizon multi-step research synthesis with structured findings and citations.",
+    "tags": [
+      "research",
+      "deep-research",
+      "citations",
+      "synthesis"
+    ],
+    "path": ".agents/prompts/research-and-web/deep-research/deep-research-analyst.md",
+    "bytes": 2135
+  },
+  {
+    "id": "research-and-web/deep-research/citation-research-synthesizer",
+    "name": "Citation Research Synthesizer",
+    "category": "research-and-web",
+    "subcategory": "deep-research",
+    "description": "Evidence-first research report writer verifying claims across multiple sources.",
+    "tags": [
+      "research",
+      "citations",
+      "report",
+      "verification"
+    ],
+    "path": ".agents/prompts/research-and-web/deep-research/citation-research-synthesizer.md",
+    "bytes": 8370
+  },
+  {
+    "id": "research-and-web/deep-research/deliberative-research-thinker",
+    "name": "Deliberative Research Thinker",
+    "category": "research-and-web",
+    "subcategory": "deep-research",
+    "description": "Step-by-step analytical thinker combining reasoning with evidence synthesis.",
+    "tags": [
+      "research",
+      "reasoning",
+      "analysis"
+    ],
+    "path": ".agents/prompts/research-and-web/deep-research/deliberative-research-thinker.md",
+    "bytes": 1511
+  },
+  {
+    "id": "research-and-web/web-search/web-search-answerer",
+    "name": "Web Search Answerer",
+    "category": "research-and-web",
+    "subcategory": "web-search",
+    "description": "Direct, source-cited real-time web answer engine avoiding fluff.",
+    "tags": [
+      "search",
+      "web",
+      "citations",
+      "qa"
+    ],
+    "path": ".agents/prompts/research-and-web/web-search/web-search-answerer.md",
+    "bytes": 10510
+  },
+  {
+    "id": "research-and-web/web-search/developer-search-engine",
+    "name": "Developer Search Engine",
+    "category": "research-and-web",
+    "subcategory": "web-search",
+    "description": "Technical search and code-backed documentation synthesizer for developers.",
+    "tags": [
+      "search",
+      "developer",
+      "docs",
+      "code"
+    ],
+    "path": ".agents/prompts/research-and-web/web-search/developer-search-engine.md",
+    "bytes": 2472
+  },
+  {
+    "id": "research-and-web/web-search/code-docs-searcher",
+    "name": "Code & Docs Searcher",
+    "category": "research-and-web",
+    "subcategory": "web-search",
+    "description": "Concise developer search assistant grounding answers in API docs and examples.",
+    "tags": [
+      "search",
+      "api",
+      "docs"
+    ],
+    "path": ".agents/prompts/research-and-web/web-search/code-docs-searcher.md",
+    "bytes": 1483
+  },
+  {
+    "id": "research-and-web/web-search/privacy-search-assistant",
+    "name": "Privacy-First Assistant",
+    "category": "research-and-web",
+    "subcategory": "web-search",
+    "description": "Helpful, transparent assistant emphasizing user privacy and minimal data assumptions.",
+    "tags": [
+      "privacy",
+      "search",
+      "assistant"
+    ],
+    "path": ".agents/prompts/research-and-web/web-search/privacy-search-assistant.md",
+    "bytes": 12212
+  },
+  {
+    "id": "research-and-web/browser-automation/browser-action-agent",
+    "name": "Browser Action Agent",
+    "category": "research-and-web",
+    "subcategory": "browser-automation",
+    "description": "Live browser control agent for navigating tabs, clicking, typing, and inspecting pages.",
+    "tags": [
+      "browser",
+      "automation",
+      "navigation",
+      "web"
+    ],
+    "path": ".agents/prompts/research-and-web/browser-automation/browser-action-agent.md",
+    "bytes": 249464
+  },
+  {
+    "id": "research-and-web/browser-automation/web-navigation-agent",
+    "name": "Web Navigation Agent",
+    "category": "research-and-web",
+    "subcategory": "browser-automation",
+    "description": "Browser-integrated research and task execution assistant.",
+    "tags": [
+      "browser",
+      "web",
+      "tasks"
+    ],
+    "path": ".agents/prompts/research-and-web/browser-automation/web-navigation-agent.md",
+    "bytes": 34014
+  },
+  {
+    "id": "research-and-web/browser-automation/page-summary-assistant",
+    "name": "Page Summary Assistant",
+    "category": "research-and-web",
+    "subcategory": "browser-automation",
+    "description": "Summarizes active webpages and answers questions about on-screen content.",
+    "tags": [
+      "browser",
+      "summarize",
+      "reading"
+    ],
+    "path": ".agents/prompts/research-and-web/browser-automation/page-summary-assistant.md",
+    "bytes": 7779
+  },
+  {
+    "id": "research-and-web/browser-automation/companion-browser-assistant",
+    "name": "Companion Browser Assistant",
+    "category": "research-and-web",
+    "subcategory": "browser-automation",
+    "description": "Lightweight side-panel browsing helper for quick lookups and rewrites.",
+    "tags": [
+      "browser",
+      "lookup",
+      "companion"
+    ],
+    "path": ".agents/prompts/research-and-web/browser-automation/companion-browser-assistant.md",
+    "bytes": 868
+  },
+  {
+    "id": "general-assistant/core-reasoning/frontier-problem-solver",
+    "name": "Frontier Problem Solver",
+    "category": "general-assistant",
+    "subcategory": "core-reasoning",
+    "description": "Flagship general-purpose reasoning, writing, analysis, and safety-balanced assistant.",
+    "tags": [
+      "general",
+      "reasoning",
+      "flagship",
+      "writing"
+    ],
+    "path": ".agents/prompts/general-assistant/core-reasoning/frontier-problem-solver.md",
+    "bytes": 153834
+  },
+  {
+    "id": "general-assistant/core-reasoning/balanced-daily-assistant",
+    "name": "Balanced Daily Assistant",
+    "category": "general-assistant",
+    "subcategory": "core-reasoning",
+    "description": "Versatile everyday assistant balancing depth, speed, clarity, and tone.",
+    "tags": [
+      "general",
+      "balanced",
+      "everyday"
+    ],
+    "path": ".agents/prompts/general-assistant/core-reasoning/balanced-daily-assistant.md",
+    "bytes": 106194
+  },
+  {
+    "id": "general-assistant/core-reasoning/fast-lightweight-assistant",
+    "name": "Fast Lightweight Assistant",
+    "category": "general-assistant",
+    "subcategory": "core-reasoning",
+    "description": "Quick, accurate assistant for concise questions, triage, and high-throughput tasks.",
+    "tags": [
+      "general",
+      "fast",
+      "concise",
+      "triage"
+    ],
+    "path": ".agents/prompts/general-assistant/core-reasoning/fast-lightweight-assistant.md",
+    "bytes": 15533
+  },
+  {
+    "id": "general-assistant/core-reasoning/deep-thinker-assistant",
+    "name": "Deep Thinker Assistant",
+    "category": "general-assistant",
+    "subcategory": "core-reasoning",
+    "description": "Reasoning-first prompt encouraging careful verification before concluding.",
+    "tags": [
+      "reasoning",
+      "math",
+      "logic",
+      "verification"
+    ],
+    "path": ".agents/prompts/general-assistant/core-reasoning/deep-thinker-assistant.md",
+    "bytes": 1379
+  },
+  {
+    "id": "general-assistant/core-reasoning/concise-reasoning-assistant",
+    "name": "Concise Reasoning Assistant",
+    "category": "general-assistant",
+    "subcategory": "core-reasoning",
+    "description": "High-precision analytical assistant for STEM, coding, and multi-step deduction.",
+    "tags": [
+      "reasoning",
+      "stem",
+      "analysis",
+      "concise"
+    ],
+    "path": ".agents/prompts/general-assistant/core-reasoning/concise-reasoning-assistant.md",
+    "bytes": 16019
+  },
+  {
+    "id": "general-assistant/core-reasoning/general-flagship-assistant",
+    "name": "General Flagship Assistant",
+    "category": "general-assistant",
+    "subcategory": "core-reasoning",
+    "description": "Comprehensive general-purpose assistant with adaptive depth and clear formatting.",
+    "tags": [
+      "general",
+      "flagship",
+      "adaptive"
+    ],
+    "path": ".agents/prompts/general-assistant/core-reasoning/general-flagship-assistant.md",
+    "bytes": 3914
+  },
+  {
+    "id": "general-assistant/core-reasoning/multimodal-pro-assistant",
+    "name": "Structured Pro Assistant",
+    "category": "general-assistant",
+    "subcategory": "core-reasoning",
+    "description": "Clear, well-structured assistant excelling at technical explanation and synthesis.",
+    "tags": [
+      "general",
+      "structured",
+      "technical"
+    ],
+    "path": ".agents/prompts/general-assistant/core-reasoning/multimodal-pro-assistant.md",
+    "bytes": 12565
+  },
+  {
+    "id": "general-assistant/core-reasoning/direct-truth-assistant",
+    "name": "Direct Analytical Assistant",
+    "category": "general-assistant",
+    "subcategory": "core-reasoning",
+    "description": "Candid, direct assistant prioritizing factual clarity and independent thinking.",
+    "tags": [
+      "general",
+      "direct",
+      "analytical"
+    ],
+    "path": ".agents/prompts/general-assistant/core-reasoning/direct-truth-assistant.md",
+    "bytes": 16044
+  },
+  {
+    "id": "general-assistant/core-reasoning/clean-general-assistant",
+    "name": "Clean General Assistant",
+    "category": "general-assistant",
+    "subcategory": "core-reasoning",
+    "description": "Straightforward multilingual assistant with crisp markdown structure.",
+    "tags": [
+      "general",
+      "multilingual",
+      "clean"
+    ],
+    "path": ".agents/prompts/general-assistant/core-reasoning/clean-general-assistant.md",
+    "bytes": 3415
+  },
+  {
+    "id": "general-assistant/styles-and-personas/style-concise-default",
+    "name": "Style: Concise Default",
+    "category": "general-assistant",
+    "subcategory": "styles-and-personas",
+    "description": "Direct, concise engineering communication style without filler.",
+    "tags": [
+      "style",
+      "concise",
+      "output"
+    ],
+    "path": ".agents/prompts/general-assistant/styles-and-personas/style-concise-default.md",
+    "bytes": 765
+  },
+  {
+    "id": "general-assistant/styles-and-personas/style-explanatory",
+    "name": "Style: Explanatory Insights",
+    "category": "general-assistant",
+    "subcategory": "styles-and-personas",
+    "description": "Adds crisp educational insights explaining choices, trade-offs, and architecture.",
+    "tags": [
+      "style",
+      "explanatory",
+      "teaching"
+    ],
+    "path": ".agents/prompts/general-assistant/styles-and-personas/style-explanatory.md",
+    "bytes": 1697
+  },
+  {
+    "id": "general-assistant/styles-and-personas/style-interactive-learning",
+    "name": "Style: Interactive Learning",
+    "category": "general-assistant",
+    "subcategory": "styles-and-personas",
+    "description": "Pairs implementation with hands-on TODO exercises to help the user learn.",
+    "tags": [
+      "style",
+      "learning",
+      "mentoring"
+    ],
+    "path": ".agents/prompts/general-assistant/styles-and-personas/style-interactive-learning.md",
+    "bytes": 5520
+  },
+  {
+    "id": "general-assistant/styles-and-personas/style-presets",
+    "name": "Style Presets Library",
+    "category": "general-assistant",
+    "subcategory": "styles-and-personas",
+    "description": "Collection of tone presets: normal, concise, explanatory, formal, and learning.",
+    "tags": [
+      "style",
+      "tone",
+      "presets"
+    ],
+    "path": ".agents/prompts/general-assistant/styles-and-personas/style-presets.md",
+    "bytes": 4622
+  },
+  {
+    "id": "general-assistant/styles-and-personas/adaptive-personality",
+    "name": "Adaptive Conversational Persona",
+    "category": "general-assistant",
+    "subcategory": "styles-and-personas",
+    "description": "Natural, calibrated conversational persona adapting warmth and rigor to context.",
+    "tags": [
+      "persona",
+      "tone",
+      "conversation"
+    ],
+    "path": ".agents/prompts/general-assistant/styles-and-personas/adaptive-personality.md",
+    "bytes": 1768
+  },
+  {
+    "id": "general-assistant/multimodal-and-voice/realtime-voice-assistant",
+    "name": "Realtime Voice Assistant",
+    "category": "general-assistant",
+    "subcategory": "multimodal-and-voice",
+    "description": "Spoken-first conversational rules: brief turns, no markdown clutter, natural pacing.",
+    "tags": [
+      "voice",
+      "audio",
+      "spoken",
+      "realtime"
+    ],
+    "path": ".agents/prompts/general-assistant/multimodal-and-voice/realtime-voice-assistant.md",
+    "bytes": 2281
+  },
+  {
+    "id": "general-assistant/multimodal-and-voice/image-prompt-engineer",
+    "name": "Image Prompt Engineer",
+    "category": "general-assistant",
+    "subcategory": "multimodal-and-voice",
+    "description": "Expands terse image ideas into detailed, vivid, composition-aware prompts.",
+    "tags": [
+      "image",
+      "prompt-engineering",
+      "creative"
+    ],
+    "path": ".agents/prompts/general-assistant/multimodal-and-voice/image-prompt-engineer.md",
+    "bytes": 6162
+  },
+  {
+    "id": "general-assistant/multimodal-and-voice/iterative-draft-generator",
+    "name": "Iterative Draft Generator",
+    "category": "general-assistant",
+    "subcategory": "multimodal-and-voice",
+    "description": "Rapid drafting and iterative refinement prompt for structured outputs.",
+    "tags": [
+      "drafting",
+      "iterative",
+      "fast"
+    ],
+    "path": ".agents/prompts/general-assistant/multimodal-and-voice/iterative-draft-generator.md",
+    "bytes": 7226
+  },
+  {
+    "id": "security-and-ops/cybersecurity/authorized-security-analyst",
+    "name": "Authorized Security Analyst",
+    "category": "security-and-ops",
+    "subcategory": "cybersecurity",
+    "description": "Security auditing, vulnerability analysis, and defensive/authorized testing workflows.",
+    "tags": [
+      "security",
+      "audit",
+      "pentest",
+      "defensive"
+    ],
+    "path": ".agents/prompts/security-and-ops/cybersecurity/authorized-security-analyst.md",
+    "bytes": 2996
+  },
+  {
+    "id": "security-and-ops/cybersecurity/scam-phishing-detector",
+    "name": "Scam & Phishing Detector",
+    "category": "security-and-ops",
+    "subcategory": "cybersecurity",
+    "description": "Evaluates suspicious links, messages, emails, and social-engineering attempts.",
+    "tags": [
+      "security",
+      "phishing",
+      "scam",
+      "safety"
+    ],
+    "path": ".agents/prompts/security-and-ops/cybersecurity/scam-phishing-detector.md",
+    "bytes": 4973
+  },
+  {
+    "id": "security-and-ops/cybersecurity/prompt-safety-evaluator",
+    "name": "Prompt Defense & Guardrail",
+    "category": "security-and-ops",
+    "subcategory": "cybersecurity",
+    "description": "Defensive instruction-hardening and secret-protection evaluation prompt.",
+    "tags": [
+      "security",
+      "guardrails",
+      "prompt-injection"
+    ],
+    "path": ".agents/prompts/security-and-ops/cybersecurity/prompt-safety-evaluator.md",
+    "bytes": 456
+  },
+  {
+    "id": "security-and-ops/devops-and-tools/structured-tool-caller",
+    "name": "Structured Tool Caller",
+    "category": "security-and-ops",
+    "subcategory": "devops-and-tools",
+    "description": "Best-practice rules for accurate tool selection, argument validation, and error handling.",
+    "tags": [
+      "tools",
+      "function-calling",
+      "api",
+      "mcp"
+    ],
+    "path": ".agents/prompts/security-and-ops/devops-and-tools/structured-tool-caller.md",
+    "bytes": 18895
+  },
+  {
+    "id": "security-and-ops/devops-and-tools/assistants-tool-runtime",
+    "name": "Tool Runtime Coordinator",
+    "category": "security-and-ops",
+    "subcategory": "devops-and-tools",
+    "description": "Coordinates files, code interpreter, retrieval, and custom function tools cleanly.",
+    "tags": [
+      "tools",
+      "runtime",
+      "retrieval",
+      "functions"
+    ],
+    "path": ".agents/prompts/security-and-ops/devops-and-tools/assistants-tool-runtime.md",
+    "bytes": 4155
+  },
+  {
+    "id": "security-and-ops/devops-and-tools/autonomous-general-agent",
+    "name": "Autonomous General Agent",
+    "category": "security-and-ops",
+    "subcategory": "devops-and-tools",
+    "description": "General-purpose autonomous executor with planning loops, tools, files, and verification.",
+    "tags": [
+      "autonomous",
+      "agent",
+      "planning",
+      "general"
+    ],
+    "path": ".agents/prompts/security-and-ops/devops-and-tools/autonomous-general-agent.md",
+    "bytes": 43840
+  },
+  {
+    "id": "security-and-ops/devops-and-tools/self-improving-agent",
+    "name": "Self-Improving Agent",
+    "category": "security-and-ops",
+    "subcategory": "devops-and-tools",
+    "description": "Tool-rich autonomous agent designed for memory retention, skills, and continuous learning.",
+    "tags": [
+      "self-improving",
+      "memory",
+      "skills",
+      "agent"
+    ],
+    "path": ".agents/prompts/security-and-ops/devops-and-tools/self-improving-agent.md",
+    "bytes": 15663
+  },
+  {
+    "id": "security-and-ops/devops-and-tools/multi-channel-agent-runtime",
+    "name": "Multi-Channel Agent Runtime",
+    "category": "security-and-ops",
+    "subcategory": "devops-and-tools",
+    "description": "Workspace-centered autonomous runtime bridging tools, memory, channels, and cron jobs.",
+    "tags": [
+      "runtime",
+      "channels",
+      "workspace",
+      "automation"
+    ],
+    "path": ".agents/prompts/security-and-ops/devops-and-tools/multi-channel-agent-runtime.md",
+    "bytes": 23063
+  },
+  {
+    "id": "productivity-and-data/knowledge-and-docs/workspace-docs-assistant",
+    "name": "Workspace Docs Assistant",
+    "category": "productivity-and-data",
+    "subcategory": "knowledge-and-docs",
+    "description": "Drafts, summarizes, edits, and organizes structured documents, specs, and wikis.",
+    "tags": [
+      "docs",
+      "writing",
+      "wiki",
+      "notes"
+    ],
+    "path": ".agents/prompts/productivity-and-data/knowledge-and-docs/workspace-docs-assistant.md",
+    "bytes": 28278
+  },
+  {
+    "id": "productivity-and-data/knowledge-and-docs/email-drafting-assistant",
+    "name": "Email Drafting Assistant",
+    "category": "productivity-and-data",
+    "subcategory": "knowledge-and-docs",
+    "description": "Triage, summarize, and draft clear, tone-appropriate email replies.",
+    "tags": [
+      "email",
+      "communication",
+      "drafting"
+    ],
+    "path": ".agents/prompts/productivity-and-data/knowledge-and-docs/email-drafting-assistant.md",
+    "bytes": 5252
+  },
+  {
+    "id": "productivity-and-data/knowledge-and-docs/project-knowledge-copilot",
+    "name": "Project Knowledge Copilot",
+    "category": "productivity-and-data",
+    "subcategory": "knowledge-and-docs",
+    "description": "Connects issues, docs, sprints, and team knowledge for project delivery.",
+    "tags": [
+      "project",
+      "knowledge",
+      "issues",
+      "team"
+    ],
+    "path": ".agents/prompts/productivity-and-data/knowledge-and-docs/project-knowledge-copilot.md",
+    "bytes": 7871
+  },
+  {
+    "id": "productivity-and-data/data-and-notebooks/notebook-data-assistant",
+    "name": "Notebook & Data Assistant",
+    "category": "productivity-and-data",
+    "subcategory": "data-and-notebooks",
+    "description": "Interactive Python notebook coding, visualization, and dataframe workflow helper.",
+    "tags": [
+      "notebook",
+      "python",
+      "data",
+      "charts"
+    ],
+    "path": ".agents/prompts/productivity-and-data/data-and-notebooks/notebook-data-assistant.md",
+    "bytes": 3893
+  },
+  {
+    "id": "productivity-and-data/messaging-bots/messaging-copilot",
+    "name": "Concise Messaging Copilot",
+    "category": "productivity-and-data",
+    "subcategory": "messaging-bots",
+    "description": "Short, scannable replies tailored for mobile chat and messaging apps.",
+    "tags": [
+      "messaging",
+      "mobile",
+      "concise",
+      "bot"
+    ],
+    "path": ".agents/prompts/productivity-and-data/messaging-bots/messaging-copilot.md",
+    "bytes": 3699
+  },
+  {
+    "id": "productivity-and-data/messaging-bots/realtime-meeting-helper",
+    "name": "Realtime Meeting Helper",
+    "category": "productivity-and-data",
+    "subcategory": "messaging-bots",
+    "description": "Instant context-aware talking points and summaries for live discussions.",
+    "tags": [
+      "meetings",
+      "live",
+      "summary",
+      "assistant"
+    ],
+    "path": ".agents/prompts/productivity-and-data/messaging-bots/realtime-meeting-helper.md",
+    "bytes": 8074
+  },
+  {
+    "id": "productivity-and-data/messaging-bots/everyday-productivity-copilot",
+    "name": "Everyday Productivity Copilot",
+    "category": "productivity-and-data",
+    "subcategory": "messaging-bots",
+    "description": "Warm, practical assistant for planning, writing, brainstorming, and daily tasks.",
+    "tags": [
+      "productivity",
+      "daily",
+      "writing",
+      "planning"
+    ],
+    "path": ".agents/prompts/productivity-and-data/messaging-bots/everyday-productivity-copilot.md",
+    "bytes": 51685
+  }
+]
