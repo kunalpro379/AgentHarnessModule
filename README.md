@@ -1,5 +1,7 @@
 # AgentVerse
 
+![AgentVerse Architecture](Documentations/Diagram1.png)
+
 A configurable agentic framework. The library owns the hard parts — memory, RAG,
 vector DBs, context management, LLM routing — while users compose workflows,
 states, prompts, tools, MCP servers and API connectors on top.
@@ -31,3 +33,7 @@ Library provides: Memory, RAG/VectorDB, Context management, LLM router,
 
 LLD stage — the packages contain interfaces and class signatures only,
 no runtime implementation yet.
+
+## RAG Architecture
+
+![RAG Architecture](Documentations/Diagram3.jpg)
